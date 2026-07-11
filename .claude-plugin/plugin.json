@@ -1,0 +1,8 @@
+{
+  "name": "sdd-verifier",
+  "version": "1.0.0",
+  "description": "SDD — a verification gate for non-code LLM deliverables (letters, emails, audits, comparisons, plans, synthesis). Lane-1 (sdd-verify): deterministic scripts for dates, arithmetic, format, and house style — the near-free default before handoff. Lane-2 (sdd-fact-check): fresh-context fact-integrity pass, gated to drafts built from external unmemorized facts. Plus a revision-triple guard against silent claim inflation. Verifier-only by design: the spec-authoring front door was cut after measurement showed ~5x token cost for no quality gain.",
+  "author": {
+    "name": "MelchiorLaTour"
+  }
+}
